@@ -4,7 +4,7 @@ MyBox => Mac - OS X Yosemite
  
 A] Install Jenkins (https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Jenkins) 
 
-B] Setup Github (https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Github)
+B] Setup Github (https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Git-Command)
 
-C] Create Job to say ``` Hello World ```
+C] Create Job to say ``` Hello World ``` evry time repository change
  
