@@ -1,4 +1,4 @@
-Install Jenkins: 
+**Install Jenkins:** 
 
 Before you start installing Jenkins make sure you have JRE 1.7 or latest
 I like JDK ;)
