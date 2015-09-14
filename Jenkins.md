@@ -9,12 +9,12 @@ you have a servlet container that supports Servlet 2.4/JSP 2.0 or later, such as
 
 Else
 
-a. Download / Run latest & greatest pkg file from https://jenkins-ci.org/
+a. Download / Run latest & greatest pkg file from https://jenkins-ci.org/  <br>
 b. install using :: sudo installer -pkg ~/Documents/AllFiles/01Downloads/jenkins-1.628.pkg  -target /
 
 
-With Default settings:-
-	•	To manually start the daemon: sudo launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist
+With Default settings:-<br>
+	•	To manually start the daemon: sudo launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist <br>
 	•	To manually stop the daemon: sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
 
 Reference:: https://wiki.jenkins-ci.org/display/JENKINS/Thanks+for+using+OSX+Installer
@@ -43,6 +43,8 @@ With Basic user level access:-
 13. Choose Create an account
 14. Specify the user name you used in the above step, and fill in the rest
 If everything works smoothly, you are now logged on as yourself with full permissions. If something goes wrong, follow reset the security setting.
+
+
 Reference:: https://wiki.jenkins-ci.org/display/JENKINS/Standard+Security+Setup
 
 More security setup can be found @ https://wiki.jenkins-ci.org/display/JENKINS/Securing+Jenkins
