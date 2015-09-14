@@ -14,15 +14,16 @@ b. install using :: sudo installer -pkg ~/Documents/AllFiles/01Downloads/jenkins
 
 
 With Default settings:-<br>
-	•	To manually start the daemon: sudo launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist <br>
-	•	To manually stop the daemon: sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
+	•	To manually start the daemon: `sudo launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist` <br>
+	•	To manually stop the daemon: `sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist`
 
 Reference:: https://wiki.jenkins-ci.org/display/JENKINS/Thanks+for+using+OSX+Installer
 
-Setup Security Permission to avoid hacks :)
+_**Setup Security Permission to avoid hacks :)**_
 
 Immediately after installation, Jenkins will allow anyone to run anything as user jenkins, which is bad.  This page shows you how to set up basic security using the Configure Global Security page.
-The Configure Global Security page has two sections in which you:
+The Configure Global Security page has two sections in which you:-
+
 	•	Set the security realm to determine who is allowed access
 	•	Set the authorization to determine what each user is allowed to do
 
