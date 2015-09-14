@@ -4,5 +4,7 @@ MyBox => Mac - OS X Yosemite
  
 A] Install Jenkins (https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Jenkins) 
 
-B] Create Job to say ``` Hello World ```
+B] Setup Github (https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Github)
+
+C] Create Job to say ``` Hello World ```
  
