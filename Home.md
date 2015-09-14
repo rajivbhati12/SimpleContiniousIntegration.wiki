@@ -2,8 +2,7 @@ Welcome to the _SampleContiniousIntegration_ wiki!
 
 MyBox => Mac - OS X Yosemite
  
-Install Jenkins (https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Jenkins) 
+A] Install Jenkins (https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Jenkins) 
 
-
-Create Job to say ``` Hello World ```
+B] Create Job to say ``` Hello World ```
  
