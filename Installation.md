@@ -1,4 +1,4 @@
-**Install Jenkins:** 
+<u>**Jenkins:** 
 
 Before you start installing Jenkins make sure you have JRE 1.7 or latest
 I like JDK ;)
@@ -50,7 +50,7 @@ Reference:: https://wiki.jenkins-ci.org/display/JENKINS/Standard+Security+Setup
 
 More security setup can be found @ https://wiki.jenkins-ci.org/display/JENKINS/Securing+Jenkins
 
-**Install Xcode:**
+<u>**Xcode:**
 
 You need Xcode to work on any build/development project on mac <br>
 Jenkins will throw below message if you don't have Xcode while creating Freestyle Project <br>
