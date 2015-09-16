@@ -12,6 +12,6 @@
 **How to add contents to this repository:**
 
 `cd CI` <- copy/check contents of this folder  <br>
-`git add simpleMath.sh`  <- change in location <br>
+`git add simpleMath.sh`  <- change at location <br>
 `git commit -m 'next commit'` <-  commit change <br>
 `git push -u origin master` <br>
