@@ -6,5 +6,5 @@ A] Install Jenkins (https://github.com/rajivbhati12/SampleContiniousIntegration/
 
 B] Setup Github (https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Git-Command)
 
-C] Create Job to say ``` Hello World ``` evry time repository change
+C] Create Job to say ``` Hello World ``` every time repository change
  
