@@ -12,4 +12,5 @@
 **How to add contents to this repository:**
 
 `cd CI` <- copy/check contents of this folder  <br>
+`git commit -m 'next commit` <-  commit change <br>
 `git push -u origin master` <br>
