@@ -1,3 +1,5 @@
+<u>**Jenkins:**
+
 Before you start installing Jenkins make sure you have JRE 1.7 or latest
 I like JDK ;)
 
@@ -48,3 +50,16 @@ Reference:: https://wiki.jenkins-ci.org/display/JENKINS/Standard+Security+Setup
 
 More security setup can be found @ https://wiki.jenkins-ci.org/display/JENKINS/Securing+Jenkins
 
+
+<u>**Xcode:**
+
+You need Xcode to work on any build/development project on Mac <br>
+Jenkins will throw below message if you don't have Xcode while creating Freestyle Project <br>
+
+`Failed to connect to repository : Command "git ls-remote -h git@github.com:rajivbhati12/SampleContiniousIntegration.git HEAD" returned status code 1:`
+`stdout: `
+`stderr: xcode-select: error: no developer tools were found at '/Applications/Xcode.app', and no install could be requested (perhaps no UI is present), please install manually from 'developer.apple.com'.`
+
+You can download and install Xcode from App Store.
+
+Reference::https://developer.apple.com/xcode/
