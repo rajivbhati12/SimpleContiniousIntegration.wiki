@@ -26,5 +26,16 @@ Since I had both Mac & Ubuntu I am using Mac as Jenkin server and Dell as dev bo
 A] [Jenkins](https://github.com/rajivbhati12/SimpleContiniousIntegration/wiki/Jenkins) <br>
 B] [Xcode](https://github.com/rajivbhati12/SimpleContiniousIntegration/wiki/Jenkins) [because of Mac] <br>
 C] [Github](https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Git) <br>
-D] Create Job to say ``` Hello World ``` every time repository change
+
+
+**Project design and development**
+
+We need a project for which we are planning to implement CI. <br>
+Therefore, create a simple match function in bash and push it to git, this will be our project - To implement simple math function
+
+**Build Automation**
+
+Create a freestyle Project and make sure to have **'Build when a change is pushed to GitHub'** set as Build Trigger
+
+
  
