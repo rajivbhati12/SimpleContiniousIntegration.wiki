@@ -1,9 +1,26 @@
-### Welcome to the _SampleContiniousIntegration_ wiki!
+### Welcome to the _SimpleContiniousIntegration_ wiki!
 
 
 
-MyBox => Mac - OS X Yosemite
+MyBoxes => <br>
+MacBook Pro - OS X Yosemite <br> 
+Dell Inspiron 1750 - Ubuntu 14.04.3 LTS
 
+Continuous Integration (CI) is a development practice that requires developers to integrate code into a shared repository several times a day. Each check-in is then verified by an automated build, allowing teams to detect problems early.<br>
+By integrating regularly, you can detect errors quickly, and locate them more easily.
+
+Reference & more detail @ https://www.thoughtworks.com/continuous-integration
+
+This a simple project describing continious integration implementation via minimal usage of Tools & Technology. <br>
+
+Ingredients for CI:<br>
+A] Jenkins - To start automatically build process and running test every time someone pushes new code or change to source repository<br>
+B] Github - Source Code repository<br>
+C] Bash - To write our simple math function as Project<br>
+
+Since I had both Mac & Ubuntu I am using Mac as Jenkin server and Dell as dev box :) , but you can do the same on one box
+
+ 
 **Installation & Configurations:**
  
 A] [Jenkins](https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Installation) <br>
