@@ -1,11 +1,11 @@
 Before you start installing Jenkins make sure you have JRE 1.7 or latest
 I like JDK ;)
 
-If
+**If**
 
 you have a servlet container that supports Servlet 2.4/JSP 2.0 or later, such as Glassfish, Tomcat 5, JBoss, Jetty 6, etc., then you can deploy jenkins.war as you would any WAR file. Refer https://wiki.jenkins-ci.org/display/JENKINS/Containers for more about container-specific installation instruction.
 
-Else
+**Else**
 
 a. Download / Run latest & greatest pkg file from https://jenkins-ci.org/  <br>
 b. install using :: sudo installer -pkg ~/Documents/AllFiles/01Downloads/jenkins-1.628.pkg  -target /
@@ -48,15 +48,3 @@ Reference:: https://wiki.jenkins-ci.org/display/JENKINS/Standard+Security+Setup
 
 More security setup can be found @ https://wiki.jenkins-ci.org/display/JENKINS/Securing+Jenkins
 
-<u>**Xcode:**
-
-You need Xcode to work on any build/development project on mac <br>
-Jenkins will throw below message if you don't have Xcode while creating Freestyle Project <br>
-
-`Failed to connect to repository : Command "git ls-remote -h git@github.com:rajivbhati12/SampleContiniousIntegration.git HEAD" returned status code 1:`
-`stdout: `
-`stderr: xcode-select: error: no developer tools were found at '/Applications/Xcode.app', and no install could be requested (perhaps no UI is present), please install manually from 'developer.apple.com'.`
-
-You can download and install Xcode from App Store.
-
-Reference::https://developer.apple.com/xcode/
