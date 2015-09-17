@@ -25,6 +25,6 @@ Since I had both Mac & Ubuntu I am using Mac as Jenkin server and Dell as dev bo
  
 A] [Jenkins](https://github.com/rajivbhati12/SimpleContiniousIntegration/wiki/Jenkins) <br>
 B] [Xcode](https://github.com/rajivbhati12/SimpleContiniousIntegration/wiki/Jenkins) [because of Mac] <br>
-C] [Setup Github](https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Git) <br>
+C] [Github](https://github.com/rajivbhati12/SampleContiniousIntegration/wiki/Git) <br>
 D] Create Job to say ``` Hello World ``` every time repository change
  
